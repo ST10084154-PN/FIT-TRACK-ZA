@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "485233392391",
+    "project_id": "fittracksa",
+    "storage_bucket": "fittracksa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:485233392391:android:2a609d62eccb55a85663a2",
+        "android_client_info": {
+          "package_name": "za.co.fittrack"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "485233392391-8avvlvvs90ktjv60d4ni28pssopn4ktl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "za.co.fittrack",
+            "certificate_hash": "2d9e231809d1504349796a0b6407dca1d41df12d"
+          }
+        },
+        {
+          "client_id": "485233392391-rlr2dn2qqdeauukd16ukjdqdb0j93p0b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOC0n3d0B5qZi-En8Ei2b-oHA2ksz6fTs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "485233392391-rlr2dn2qqdeauukd16ukjdqdb0j93p0b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

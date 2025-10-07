@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">FitTrack SA</string>
+    <string name="welcome">Siyakwamukela ku-FitTrack SA</string>
+    <string name="menu_dashboard">Ishidi</string>
+    <string name="menu_activity">Umsebenzi</string>
+    <string name="menu_nutrition">Ukudla</string>
+    <string name="menu_progress">Inqubekela phambili</string>
+    <string name="menu_settings">Izilungiselelo</string>
+</resources>
