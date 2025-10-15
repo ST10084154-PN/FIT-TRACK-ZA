@@ -11,5 +11,5 @@ interface ApiService {
     suspend fun getActivities(): Response<List<ActivityEntity>>
 
     @POST("activity")
-    suspend fun postActivity(@Body activity: ActivityEntity): Response<Map<String,Any>>
+    suspend fun postActivity(@Body activity: ActivityEntity): Response<Map<String, Any>>
 }

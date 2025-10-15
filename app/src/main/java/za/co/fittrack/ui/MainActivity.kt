@@ -3,11 +3,6 @@ package za.co.fittrack.ui
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.commit
-import androidx.work.ExistingPeriodicWorkPolicy
-import androidx.work.PeriodicWorkRequestBuilder
-import androidx.work.WorkManager
-import java.util.concurrent.TimeUnit
-
 import com.google.android.material.bottomnavigation.BottomNavigationView
 import za.co.fittrack.R
 
@@ -17,6 +12,7 @@ class MainActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main)
 
         val nav = findViewById<BottomNavigationView>(R.id.bottom_nav)
+
         // default fragment
         if (savedInstanceState == null) {
             supportFragmentManager.commit { replace(R.id.container, DashboardFragment()) }

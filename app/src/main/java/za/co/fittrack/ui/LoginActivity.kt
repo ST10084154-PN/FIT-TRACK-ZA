@@ -17,6 +17,7 @@ import com.google.firebase.auth.GoogleAuthProvider
 import za.co.fittrack.R
 
 class LoginActivity : AppCompatActivity() {
+
     private lateinit var googleClient: GoogleSignInClient
     private lateinit var auth: FirebaseAuth
 
@@ -27,7 +28,7 @@ class LoginActivity : AppCompatActivity() {
                 val account = task.getResult(ApiException::class.java)
                 firebaseAuthWithGoogle(account)
             } catch (e: ApiException) {
-                Log.e("LoginActivity","Google sign-in failed: ${e.message}")
+                Log.e("LoginActivity", "Google sign-in failed: ${e.message}")
             }
         }
     }
@@ -57,7 +58,7 @@ class LoginActivity : AppCompatActivity() {
                 startActivity(Intent(this, MainActivity::class.java))
                 finish()
             } else {
-                Log.e("LoginActivity","Firebase auth failed: ${task.exception?.message}")
+                Log.e("LoginActivity", "Firebase auth failed: ${task.exception?.message}")
             }
         }
     }
